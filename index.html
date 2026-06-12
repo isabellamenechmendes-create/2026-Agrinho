@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> Agro<span>Sustentável</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#tecnologia">Tecnologia</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>O equilíbrio perfeito entre a alta produtividade no campo e a preservação do meio ambiente.</p>
+            <a href="#pilares" class="btn-principal">Descubra Como</a>
+        </div>
+    </section>
+
+    <section id="pilares" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Nossos Pilares para o Equilíbrio</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <i class="fa-solid fa-seedling card-icon"></i>
+                    <h3>Produção Consciente</h3>
+                    <p>Uso de técnicas que protegem o solo, reduzem o desperdício de água e evitam o esgotamento dos recursos naturais.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-solar-panel card-icon"></i>
+                    <h3>Energia Limpa</h3>
+                    <p>Integração de fontes renováveis, como energia solar e biomassa, diminuindo a pegada de carbono no campo.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-tree card-icon"></i>
+                    <h3>Preservação Ativa</h3>
+                    <p>Manutenção de áreas de reserva legal e reflorestamento coexistindo com lavouras de alta performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Tecnologia a Favor da Natureza</h2>
+            <p class="section-subtitle">Clique nos botões abaixo para ver como a inovação transforma o agro.</p>
+            
+            <div class="interactive-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="drone">Drones e IA</button>
+                    <button class="tab-btn" data-tab="irrigacao">Irrigação Inteligente</button>
+                    <button class="tab-btn" data-tab="solo">Análise de Solo</button>
+                </div>
+                
+                <div class="tab-content active" id="drone">
+                    <h3>Drones & Inteligência Artificial</h3>
+                    <p>Mapeamento aéreo que identifica pragas e falhas com precisão cirúrgica. Isso reduz a aplicação de defensivos químicos em até 80%, agindo apenas onde é necessário.</p>
+                </div>
+                <div class="tab-content" id="irrigacao">
+                    <h3>Irrigação Gota a Gota automatizada</h3>
+                    <p>Sensores de umidade no solo avisam o sistema a quantidade exata de água que a planta precisa, evitando o desperdício dos recursos hídricos.</p>
+                </div>
+                <div class="tab-content" id="solo">
+                    <h3>Monitoramento Digital do Solo</h3>
+                    <p>Análises químicas em tempo real que garantem a nutrição da planta sem sobrecarregar a terra, mantendo o solo fértil por gerações.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Faça Parte Desse Futuro</h2>
+            <form id="contact-form" class="agro-form">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" required placeholder="Seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" required placeholder="seu.email@exemplo.com">
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" rows="5" required placeholder="Como podemos ajudar no seu projeto sustentável?"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+            <div id="form-feedback" class="hidden"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroSustentável. Cultivando produção, colhendo futuro.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
